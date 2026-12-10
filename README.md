@@ -158,7 +158,7 @@ Digital agency helping small businesses in Kenya with branding, social media man
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=dynamodenis&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dynamodenis&layout=compact&theme=transparent&hide_border=true&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
+<img src="https://raw.githubusercontent.com/dynamodenis/dynamodenis/main/metrics.languages.svg" alt="Languages" />
 
 </div>
 
