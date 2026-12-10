@@ -26,4 +26,4 @@ jobs:
           plugin_languages_details: percentage
           plugin_languages_limit: 8
           plugin_languages_ignored: html, css, scss, makefile, dockerfile, shell, hcl, procfile
-          commits_authoring: dynamodenis, dmbugua66@gmail.com, Denis Mbugua, Denis Mbugua <dmbugua66@gmail.com>, Dynamo Denis Mbugua <60645043+dynamodenis@users.noreply.github.com>
+          commits_authoring: dynamodenis, Denis Mbugua, Dynamo Denis Mbugua, dmbugua66@gmail.com, 60645043+dynamodenis@users.noreply.github.com
